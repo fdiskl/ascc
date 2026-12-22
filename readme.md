@@ -25,3 +25,22 @@ ascc will handle conversion in same way as GCC ([gcc docs 4.5](https://gcc.gnu.o
 Let's say we want to convert 2^31 (by 1 bigger then maximum int value) from long to int.
 Then we will subtruct 2^32 from it: `2^31 - 2^32 = - 2^31`.
 In practise upper 4 bytes of value will be dropped, if long can be represented by int - result won't change, if can't it has the result of reducing it's modulo by 2^32.
+
+# progress 
+it wont be finished probably, but yeah 
+
+- [x] 1. Returning an integer
+- [x] 2. Unary operators
+- [x] 3. Binary operators, including bitwise
+- [x] 4. Logical and relational operators
+- [x] 5. Local variables, compound assignment, `++` and `--`
+- [x] 6. `if`, ternary, `goto`
+- [x] 7. Blocks and scope
+- [x] 8. Loops and `switch`
+- [x] 9. Functions
+- [x] 10. File-scope variables, `static` and `extern`
+- [x] 11. `long`
+- [x] 12. `unsigned`
+- [ ] 13. `double` (in progress: works up to TAC, x86 generation is next)
+
+# C is a bad language for writing compilers :) 
